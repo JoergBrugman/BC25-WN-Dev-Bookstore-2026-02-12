@@ -31,5 +31,9 @@
   ],
   "resourceFolders": [
     "Demo/Resources/.resources"
-  ]
+  ],
+  "source": {
+    "repositoryUrl": "https://github.com/JoergBrugman/BC25-WN-Dev-Bookstore-2026-02-12.git",
+    "commit": "3b92ab3781279e7cbb7688d25989845cefe1bd41"
+  }
 }
